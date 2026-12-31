@@ -81,9 +81,9 @@
   <div class="container">
     <h1> Simple Encoding Tool </h1>
     <br> <br>
-    <button onclick="encrypt()">Nachricht verschlüsseln</button>
+    <button onclick="encode()">Nachricht verschlüsseln</button>
     <br><br>
-    <button onclick="decrypt()">Verschlüsselte Nachricht entschlüsseln</button>
+    <button onclick="decode()">Verschlüsselte Nachricht entschlüsseln</button>
     <br> <br>
     <label for="filetoen">Wähle Datei:</label>
 
@@ -130,12 +130,12 @@
       
       const errorText = "Keine Nachricht gefunden.";
 
-      const encrypt = () => {
+      const encode = () => {
         const input = prompt("Bitte geben Sie Ihre Nachricht ein:");
         input.trim() ? alert(window.btoa(input)) : alert(errorText);
       };
 
-      const decrypt = () => {
+      const decode = () => {
         const input = prompt("Bitte geben Sie die verschlüsselte Zeichenfolge ein:");
         input.trim() ? alert(window.atob(input)) : alert(errorText);
       };
